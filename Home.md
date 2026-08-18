@@ -4,6 +4,6 @@ Ennen projektin aloitusta ohjelmointiympäristöön asennetaan *node.js*-kehitys
 
 Työkalujen asennus tapahtuu **Powershell**-skriptin avulla. Jos koneessa ei ole sallittu skriptien suorittamista anna seuraava komento:
 
-´´´powershell 
+```powershell 
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
-´´´
+```
